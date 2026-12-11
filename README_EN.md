@@ -29,6 +29,8 @@ TODO: Add here link directly to wiki
 <img src="./res/inventory-overview.png" alt="Inventory dashboard showing sales graph, total revenues, most sell products" width="720"/>
 </p>
 
+Try it: https://ejsosa12.github.io/2026-IS-Inventario/
+
 ## What it can do
 
 - **Manage the catalog**: Register products with their category, unit (unit, lb, m, gal), sale and purchase price, and the presentations they are bought in (1 box = 50 lb).
