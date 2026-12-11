@@ -120,7 +120,6 @@ npm install
 npx ng serve
 ```
 
-# Extras
 ## Estructura
 
 ```
