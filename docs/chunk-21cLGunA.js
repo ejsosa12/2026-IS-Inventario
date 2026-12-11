@@ -1,0 +1,1 @@
+var n={unidad:`u`,lb:`lb`,m:`m`,gal:`gal`};function a(i){return i.map(e=>{let t=n[e.unidad_base]??``;return`${e.nombre} quedar\xEDa en ${+e.quedaria.toFixed(3)} ${t} (hay ${+e.existencia.toFixed(3)} ${t})`}).join(`; `)}export{a as t};

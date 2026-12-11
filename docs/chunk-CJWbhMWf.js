@@ -1,0 +1,1 @@
+import{U as If,en as gv}from"./chunk-DlLzY2gA.js";import"./chunk-DEPT7qVk.js";import{a as qn}from"./main-BMH7RUS2.js";var m=class t{static ɵfac=function(e){return new(e||t)};static ɵcmp=gv({type:t,selectors:[[`app-home`]],decls:1,vars:0,template:function(e,r){e&1&&If(0,`router-outlet`)},dependencies:[qn],encapsulation:2})};export{m as Home};
