@@ -22,11 +22,12 @@ TODO: Add here link directly to wiki
 
 </p>
 
----
 
 <p align="center">
 <img src="./res/inventory-overview.png" alt="Inventory dashboard showing sales graph, total revenues, most sell products" width="720"/>
 </p>
+
+Pruebalo con: https://ejsosa12.github.io/2026-IS-Inventario/
 
 ## Lo que puede hacer
 
